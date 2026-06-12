@@ -1,0 +1,23 @@
+#配置项目端口号
+server:
+  port: 8080
+
+  #数据库 url 用户名 用户密码
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/cloud_project?characterEncoding=utf8
+    username: root
+    password: quan7912
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    type: com.alibaba.druid.pool.DruidDataSource
+
+mybatis:
+  mapper-locations: classpath:mapper/*Mapper.xml
+  #mybatis输出日志
+#  configuration:
+#    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+logging:
+  level:
+    springfox: error
+    com.LAndJ.dao: debug
